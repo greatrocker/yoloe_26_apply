@@ -1,0 +1,7 @@
+venv/
+*.pt
+*.ts
+__pycache__/
+*.pyc
+.vscode/
+.idea/
